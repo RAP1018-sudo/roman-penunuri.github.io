@@ -37,7 +37,7 @@
         nav { position:fixed; top:0; left:0; right:0; z-index:200; padding:1.1rem 0; backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); background:rgba(5,8,14,.82); border-bottom:1px solid var(--bdr); }
         nav .wrap { display:flex; align-items:center; justify-content:space-between; }
         .nlogo { font-family:var(--fd); font-weight:700; font-size:1.15rem; letter-spacing:.06em; color:var(--white); text-decoration:none; }
-        .nlogo .r { color:var(--red); } .nlogo .b { color:var(--blue); }
+        .nlogo { display:flex; align-items:center; } .nlogo img { display:block; width:44px; height:44px; border-radius:8px; }
         .nlinks { display:flex; align-items:center; gap:1.75rem; list-style:none; }
         .nlinks a { color:var(--g2); text-decoration:none; font-family:var(--fm); font-size:.78rem; letter-spacing:.06em; transition:color .2s; position:relative; padding-bottom:3px; }
         .nlinks a::after { content:''; position:absolute; bottom:0; left:0; right:0; height:1.5px; background:var(--blue); transform:scaleX(0); transition:transform .25s; }
@@ -525,7 +525,7 @@
 
 <nav>
     <div class="wrap">
-        <a href="#home" class="nlogo">RP<span class="r">.</span><span class="b">_</span></a>
+        <a href="#home" class="nlogo" aria-label="Roman Penunuri, home"><img src="img/rp-logo.svg" alt="RP logo" width="44" height="44"></a>
         <ul class="nlinks" id="navLinks">
             <li><a href="#home">Home</a></li>
             <li><a href="#projects">Projects</a></li>
