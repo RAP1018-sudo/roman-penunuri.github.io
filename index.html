@@ -438,6 +438,12 @@
             .nlinks.mobile-open li { width:100%; }
             .nlinks.mobile-open a { display:block; padding:.85rem 0; font-size:.9rem; border-bottom:1px solid var(--bdr); }
             .nlinks.mobile-open a::after { display:none; }
+            /* Contact looks like every other link in the mobile menu until it is the current page */
+            .nlinks.mobile-open a.ncta { color:var(--g2)!important; background:none; border:0; border-bottom:1px solid var(--bdr); border-radius:0; padding:.85rem 0; font-weight:400; }
+            .nlinks.mobile-open li:last-child a.ncta { border-bottom:0; }
+            /* Current page: blue highlight + bold white text */
+            .nlinks.mobile-open a.active,
+            .nlinks.mobile-open a.ncta.active { color:var(--white)!important; font-weight:700; background:var(--bdim)!important; border:1px solid var(--bbord)!important; border-radius:4px; padding:.85rem .75rem; }
         }
 
         /* ── AI TIPS & TRICKS ── */
