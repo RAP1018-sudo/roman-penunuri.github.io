@@ -59,6 +59,8 @@
         .hstatus-block { margin-bottom:2rem; }
         .hstatus-now { display:inline-flex; align-items:center; gap:.65rem; font-family:var(--fm); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--g2); margin-bottom:.4rem; }
         .sdot-red { width:8px; height:8px; border-radius:50%; flex-shrink:0; background:var(--red); box-shadow:0 0 10px var(--red); animation:blink-r 2.4s ease-in-out infinite; }
+        .sdot-green { width:8px; height:8px; border-radius:50%; flex-shrink:0; background:#22c55e; box-shadow:0 0 10px #22c55e; animation:blink-g 2.4s ease-in-out infinite; }
+        @keyframes blink-g { 0%,100%{opacity:1;box-shadow:0 0 10px #22c55e;} 50%{opacity:.5;box-shadow:0 0 4px #22c55e;} }
         @keyframes blink-r { 0%,100%{opacity:1;box-shadow:0 0 10px var(--red);} 50%{opacity:.5;box-shadow:0 0 4px var(--red);} }
         .hstatus-avail { display:flex; align-items:center; gap:.55rem; font-family:var(--fm); font-size:.65rem; letter-spacing:.12em; text-transform:uppercase; color:var(--g3); padding-left:1.35rem; }
         .avail-dot { width:5px; height:5px; border-radius:50%; background:var(--g3); flex-shrink:0; }
@@ -555,8 +557,8 @@
     <div class="wrap">
         <div class="hstatus-block">
             <div class="hstatus-now">
-                <span class="sdot-red"></span>
-                Not available for work &mdash; currently interning at Tesla, Gigafactory Texas (Aug &ndash; Dec 2026)
+                <span class="sdot-green"></span>
+                Available for work. Finished my internship at Tesla, Gigafactory Texas (Aug &ndash; Dec 2026)
             </div>
             <div class="hstatus-avail">
                 <span class="avail-dot"></span>
